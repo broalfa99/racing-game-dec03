@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Sunset Ridge Rush — Ridge Circuit</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #101418; height: 100%; overflow: hidden; }
+  #wrap { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; }
+  canvas { display: block; background: #2e6b34; box-shadow: 0 0 60px rgba(0,0,0,.6); }
+  #hint {
+    position: fixed; left: 50%; bottom: 14px; transform: translateX(-50%);
+    color: rgba(255,255,255,.75); font: 13px/1.4 system-ui, sans-serif;
+    background: rgba(0,0,0,.45); padding: 6px 14px; border-radius: 999px;
+    pointer-events: none; white-space: nowrap;
+  }
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="game" width="1280" height="720"></canvas></div>
+<div id="hint">W / &uarr; accelerate &nbsp;&middot;&nbsp; S / &darr; brake &nbsp;&middot;&nbsp; A D / &larr; &rarr; steer &nbsp;&middot;&nbsp; R restart &nbsp;&middot;&nbsp; M mute</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
